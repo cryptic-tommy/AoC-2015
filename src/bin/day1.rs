@@ -1,13 +1,10 @@
 fn main() {
-    println!("PART 1");
-    part1();
-    println!("PART 2");
-    part2();
+    aoc_2015::solve(part1, part2);
 }
 
-fn read_data() -> String {
-    let input = include_str!("../../inputs/day1.txt").trim();
-    return input.to_string()
+fn read_data() -> &'static str {
+    let input: &str = include_str!("../../inputs/day1.txt").trim();
+    return input;
 }
 
 fn part1() {
