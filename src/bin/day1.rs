@@ -1,5 +1,3 @@
-use std::fs;
-
 fn main() {
     println!("PART 1");
     part1();
@@ -8,8 +6,8 @@ fn main() {
 }
 
 fn read_data() -> String {
-    let contents = fs::read_to_string("src/input.rs").expect("Should have been able to read the file");
-    return contents;
+    let input = include_str!("../../inputs/day1.txt").trim();
+    return input.to_string()
 }
 
 fn part1() {
